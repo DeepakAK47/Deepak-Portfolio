@@ -39,9 +39,13 @@ const portfolioData = {
       ['Machine Learning & DL', 85],
       ['Python', 90],
       ['Data Science & Analytics', 80],
-      ['DSA(C++)', 85],
+      ['DSA(C++)', 95],
       ['Pytorch', 75],
-      ['SQL', 70]
+      ['SQL', 90],
+      ['LangChain & LangGraph', 80],
+      ['FastAPI & Streamlit', 85],
+      ['Git & GitHub', 90],
+      ['Docker & Cloud Deployment', 70]
     ],
     resumeFile: 'assets/Resume_ML.pdf'
   },
