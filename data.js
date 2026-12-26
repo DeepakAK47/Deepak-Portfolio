@@ -42,7 +42,7 @@ const portfolioData = {
       ['DSA(C++)', 95],
       ['Pytorch', 75],
       ['SQL', 90],
-      ['LangChain & LangGraph', 80],
+      ['LangChain & LangGraph', 60],
       ['FastAPI & Streamlit', 85],
       ['Git & GitHub', 90],
       ['Docker & Cloud Deployment', 70]
